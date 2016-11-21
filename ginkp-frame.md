@@ -39,14 +39,15 @@ byte in the frame is the command number. The rest of the bytes form an argument.
 A command argument is an arbitrary character set not required to be bounded with
 a '\0'.
 
-+­-+-------­­­­­­­+­­­­­­­­--------+--------­­­­­­­------­+ |1| HI 0 LO 1| DATA
-| +-+-------+-­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­-------+-------------­­­­­­­­-+ | |
-<- 32k max-> | |<- 2 bytes ->| + datablock/msg's argument
-
-    +­­­­­­­­ length of the frame without the header ­ 1 byte
-
-+­ this is a command
-
+```
+ +­-+-------­­­­­­­+­­­­­­­­--------+--------­­­­­­­------­+ 
+ |1|   HI 0    LO  1|     DATA     |
+ +-+-------+-­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­-------+-------------­­­­­­­­-+ 
+ |<-    2 bytes   ->|<-  32k max-> |  
+ |                  |              + datablock/msg's argument
+ |                  +­­­­­­­­ length of the frame without the header ­ 1 byte
+ +­ this is a command
+```
 #### func  NewFrame
 
 ```go
