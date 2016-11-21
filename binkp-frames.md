@@ -60,7 +60,7 @@ Args ... Returns string, which represents command args or error ErrFrameIsNotCom
 ```go
 func (frame *Frame) CommandCode() (command.Code, error)
 ```
-CommandCode ... Returns command.Code or error ErrFrameIsNotCommand, if frame doesn't contain command or ErrEmptyFrame, if frame is empty (less 3 bytes)
+CommandCode ... Returns command.Code or error ErrFrameIsNotCommand, if frame doesn't contain command or ErrEmptyFrame, if frame is empty (less 2 bytes)
 
 #### func (*Frame) Copy
 
