@@ -15,6 +15,12 @@ var (
 	ErrEmptyFrame = errors.New("empty frame")
 )
 ```
+#### func  NewFrame
+
+```go
+func NewFrame() *Frame
+```
+NewFrame ... New binkp frame from frame pool.
 
 #### func  DeleteFrame
 
@@ -41,12 +47,6 @@ Frame ... Pinkb protocol frame. The frame header contains two bytes defining the
  |                  +­­­­­­­­ length of the frame without the header ­ 1 byte
  +­ this is a command
 ```
-#### func  NewFrame
-
-```go
-func NewFrame() *Frame
-```
-NewFrame ... New binkp frame from frame pool.
 
 #### func (*Frame) Args
 
